@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankApp - Exchange</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="phone-container">
+        
+        <div class="app-header main-blue">
+            <i class="fa-solid fa-bars menu-icon"></i>
+            <span class="page-title">EXCHANGE</span>
+            <i class="fa-solid fa-gear menu-icon"></i>
+        </div>
+
+        <div class="exchange-body">
+            <div class="currency-status">
+                <div class="coin-circle"><i class="fa-solid fa-dollar-sign"></i></div>
+                <i class="fa-solid fa-arrow-right-arrow-left swap-icon"></i>
+                <div class="coin-circle text-blue"><i class="fa-solid fa-sterling-sign"></i></div>
+            </div>
+
+            <div class="input-currency-group">
+                <div class="currency-row">
+                    <span class="currency-label">$&nbsp;&nbsp;<i class="fa-solid fa-chevron-down"></i></span>
+                    <input type="text" id="amount-usd" class="amount-input" value="1,000.00" readonly>
+                </div>
+                <div class="convert-label">CONVERT TO</div>
+                <div class="currency-row">
+                    <span class="currency-label">£&nbsp;&nbsp;<i class="fa-solid fa-chevron-down"></i></span>
+                    <input type="text" id="amount-gbp" class="amount-input" value="780.00" readonly>
+                </div>
+            </div>
+        </div>
+
+        <div class="numpad-container">
+            <div class="num-row">
+                <button class="num-btn" onclick="pressNum('1')">1</button>
+                <button class="num-btn" onclick="pressNum('2')">2</button>
+                <button class="num-btn" onclick="pressNum('3')">3</button>
+            </div>
+            <div class="num-row">
+                <button class="num-btn" onclick="pressNum('4')">4</button>
+                <button class="num-btn" onclick="pressNum('5')">5</button>
+                <button class="num-btn" onclick="pressNum('6')">6</button>
+            </div>
+            <div class="num-row">
+                <button class="num-btn" onclick="pressNum('7')">7</button>
+                <button class="num-btn" onclick="pressNum('8')">8</button>
+                <button class="num-btn" onclick="pressNum('9')">9</button>
+            </div>
+            <div class="num-row">
+                <button class="num-btn" onclick="pressNum('00')">00</button>
+                <button class="num-btn" onclick="pressNum('0')">0</button>
+                <button class="num-btn delete-btn" onclick="pressDelete()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+
+        <div class="bottom-nav">
+            <i class="fa-solid fa-house" onclick="window.location.href='dashboard.html'"></i>
+            <i class="fa-solid fa-money-bill-transfer" onclick="window.location.href='transfer.html'"></i>
+            <i class="fa-solid fa-wallet" onclick="window.location.href='payment.html'"></i>
+            <i class="fa-solid fa-calculator active" onclick="window.location.href='exchange.html'"></i>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

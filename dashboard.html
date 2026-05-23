@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankApp - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="phone-container">
+        
+        <div class="app-header main-blue">
+            <i class="fa-solid fa-bars menu-icon"></i>
+            <i class="fa-solid fa-gear menu-icon"></i>
+        </div>
+
+        <div class="profile-section main-blue">
+            <div class="profile-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+            <h3 class="user-name">Nom socheat</h3>
+            <p class="user-email">nomsocheat@email.com</p>
+
+            <div class="balance-card">
+                <span class="balance-title">BALANCE</span>
+                <h1 class="balance-amount">$1,000,000.00</h1>
+                <button class="btn-transfer" onclick="window.location.href='transfer.html'">TRANSFER</button>
+            </div>
+        </div>
+
+        <div class="transaction-section">
+            <div class="section-title">
+                <h4>LATEST TRANSACTIONS</h4>
+            </div>
+
+            <div class="transaction-list">
+                <div class="transaction-item">
+                    <div class="tx-icon icon-receive"><i class="fa-solid fa-arrow-down"></i></div>
+                    <div class="tx-info">
+                        <h5>Lorem Ipsum Company</h5>
+                        <p>Received payment</p>
+                    </div>
+                    <div class="tx-amount positive">+$2,030.80</div>
+                </div>
+
+                <div class="transaction-item">
+                    <div class="tx-icon icon-transfer"><i class="fa-solid fa-arrow-up"></i></div>
+                    <div class="tx-info">
+                        <h5>Auctor Elit Ltd.</h5>
+                        <p>Transfer money</p>
+                    </div>
+                    <div class="tx-amount negative">-$450.00</div>
+                </div>
+
+                <div class="transaction-item">
+                    <div class="tx-icon icon-bill"><i class="fa-solid fa-receipt"></i></div>
+                    <div class="tx-info">
+                        <h5>Lectus Sit Amet est</h5>
+                        <p>Gas & electricity payment</p>
+                    </div>
+                    <div class="tx-amount negative">-$239.50</div>
+                </div>
+            </div>
+            
+            <a href="#" class="more-link">more >></a>
+        </div>
+
+        <div class="bottom-nav">
+            <i class="fa-solid fa-house active" onclick="window.location.href='dashboard.html'"></i>
+            <i class="fa-solid fa-money-bill-transfer" onclick="window.location.href='transfer.html'"></i>
+            <i class="fa-solid fa-wallet" onclick="window.location.href='payment.html'"></i>
+            <i class="fa-solid fa-calculator" onclick="window.location.href='exchange.html'"></i>
+        </div>
+
+    </div>
+
+</body>
+</html>

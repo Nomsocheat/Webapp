@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankApp - Transfer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="phone-container">
+        
+        <div class="app-header main-blue">
+            <i class="fa-solid fa-bars menu-icon"></i>
+            <span class="page-title">TRANSACTION</span>
+            <i class="fa-solid fa-gear menu-icon"></i>
+        </div>
+
+        <div class="transfer-tabs">
+            <button class="tab-btn active" onclick="switchTransferTab('qr-tab', this)">SCAN QR</button>
+            <button class="tab-btn" onclick="switchTransferTab('form-tab', this)">TRANSFER FORM</button>
+        </div>
+
+        <div class="transfer-content">
+            
+           <div id="qr-tab" class="tab-pane active">
+    
+    <div class="khqr-card">
+        <div class="khqr-header">
+            <span class="khqr-logo-text">KH<span>QR</span></span>
+        </div>
+        <div class="khqr-body">
+            <div class="khqr-user-name">NOM SOCHEAT</div>
+            <div class="khqr-amount-placeholder">0</div>
+            
+            <div class="khqr-image-box">
+                <img src="photo_2026-05-21_17-17-23.jpg" alt="Acleda KHQR">
+            </div>
+        </div>
+    </div>
+
+    <div class="barcode-section">
+        <p>Try BARCODE</p>
+        <div class="barcode-box">
+            <i class="fa-solid fa-barcode"></i>
+        </div>
+    </div>
+</div>
+            <div id="form-tab" class="tab-pane">
+                <div class="transfer-icon-header">
+                    <i class="fa-solid fa-money-check-dollar"></i>
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+
+                <div class="form-group">
+                    <label>From Bank Account</label>
+                    <input type="text" class="form-control" value="00 123 456" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label>To Bank Account</label>
+                    <select class="form-control">
+                        <option value="">SELECT ACCOUNT</option>
+                        <option value="1">Sok Dara (00 987 654)</option>
+                        <option value="2">Keo Cheata (00 456 789)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Amount</label>
+                    <div class="amount-input-wrapper">
+                        <span>$&nbsp;<i class="fa-solid fa-chevron-down"></i></span>
+                        <input type="number" class="form-control-amount" placeholder="2,195.00">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Messages</label>
+                    <textarea class="form-control" rows="2" placeholder="Write message here..."></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <button class="btn-send" onclick="alert('ផ្ទេរប្រាក់ដោយជោគជ័យ!')">SEND</button>
+                    <button class="btn-cancel" onclick="window.location.href='dashboard.html'">CANCEL</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="bottom-nav">
+            <i class="fa-solid fa-house" onclick="window.location.href='dashboard.html'"></i>
+            <i class="fa-solid fa-money-bill-transfer active" onclick="window.location.href='transfer.html'"></i>
+            <i class="fa-solid fa-wallet" onclick="window.location.href='payment.html'"></i>
+            <i class="fa-solid fa-calculator" onclick="window.location.href='exchange.html'"></i>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
